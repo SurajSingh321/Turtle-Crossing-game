@@ -24,12 +24,5 @@ Each successful crossing increases the game’s speed and difficulty.
 
 ---
 
-## 🚀 How to Run
 
-1. Install Python on your system  
-2. Download or clone this repository  
-3. Open a terminal in the project folder  
-4. Run the main file using:
-
-   ```bash
-   python main.py
+ 
